@@ -44,7 +44,7 @@
     "pre-commit": "sh scripts/precommit.sh"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.1",
     "@rocky-reviews/db": "workspace:*",
@@ -52,18 +52,18 @@
     "@rocky-reviews/llm": "workspace:*",
     "@types/node": "24.19.2",
     "@types/pg": "8.23.1",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
     "pg": "8.23.1",
     "prettier": "3.10.1",
     "simple-git-hooks": "2.14.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.73.0",
-    "vitest": "5.1.1",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2",
     "yaml": "2.9.1"
   }
 }
