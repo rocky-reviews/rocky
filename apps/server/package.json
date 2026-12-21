@@ -13,7 +13,7 @@
     "dev": "tsx watch --env-file=../../.env src/main.ts"
   },
   "dependencies": {
-    "@fastify/rate-limit": "11.2.2",
+    "@fastify/rate-limit": "11.3.0",
     "@rocky-reviews/core": "workspace:*",
     "@rocky-reviews/crypto": "workspace:*",
     "@rocky-reviews/db": "workspace:*",
@@ -21,13 +21,13 @@
     "@rocky-reviews/llm": "workspace:*",
     "@rocky-reviews/log": "workspace:*",
     "@rocky-reviews/mirror": "workspace:*",
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "parse5": "8.1.1",
     "pg": "8.23.1"
   },
   "devDependencies": {
     "@rocky-reviews/schema": "workspace:*",
     "@types/pg": "8.23.1",
-    "fast-check": "4.10.3"
+    "fast-check": "4.11.0"
   }
 }

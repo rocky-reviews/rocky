@@ -14,7 +14,7 @@
     "pino": "10.4.0"
   },
   "peerDependencies": {
-    "fastify": "5.12.8"
+    "fastify": "5.12.9"
   },
   "peerDependenciesMeta": {
     "fastify": {
@@ -22,6 +22,6 @@
     }
   },
   "devDependencies": {
-    "fastify": "5.12.8"
+    "fastify": "5.12.9"
   }
 }
